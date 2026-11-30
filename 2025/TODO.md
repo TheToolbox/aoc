@@ -77,3 +77,21 @@ You haven't needed most of these yet, but they come up nearly every year, often 
 - [ ] `digit_count(n)`
 - [ ] A Chinese Remainder Theorem solver
 - [ ] `find_cycle(state, step_fn) -> (start, length)` using a `HashMap` of seen states, for "simulate a billion steps" puzzles
+
+## 7. More helpers and habits
+
+Ideas from looking back at 2025. The [helpers guide](../docs/helpers-guide.md) walks through building several of these yourself.
+
+**Helpers**
+
+- [ ] Coordinate compression and polygon math (shoelace area, point-in-polygon), for puzzles like day 9 part 2
+- [ ] A pairs iterator, or pull in `itertools` (`tuple_combinations`, `cartesian_product`, `counts`)
+- [ ] A memoize helper (a `HashMap` cache or the `cached` crate), for things like day 7 part 2's path counting
+- [ ] Debug printing for grids with a path or set of points highlighted
+
+**Setup and habits**
+
+- [ ] Pick crates now: `itertools`, `regex`, `rayon`, `rustc-hash`
+- [ ] Default to `--release` (a cargo alias, or have the runner warn on debug builds)
+- [ ] CI that runs `cargo test --workspace` on push
+- [ ] Practice in November: re-solve some 2022 to 2024 grid and graph puzzles with the new library
